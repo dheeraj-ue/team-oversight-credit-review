@@ -1,0 +1,7 @@
+model,review_budget,cases_per_queue,raw_and_calibrated_overlap,union_count,jaccard_similarity,overlap_share_of_queue,flags_changed,raw_only_flags,calibrated_only_flags
+Logistic Regression,0.05,300,63,537,0.11731843575418995,0.21,474,237,237
+Logistic Regression,0.1,600,372,828,0.4492753623188406,0.62,456,228,228
+Logistic Regression,0.2,1200,977,1423,0.6865776528460998,0.8141666666666667,446,223,223
+Gradient Boosting,0.05,300,219,381,0.5748031496062992,0.73,162,81,81
+Gradient Boosting,0.1,600,527,673,0.7830609212481426,0.8783333333333333,146,73,73
+Gradient Boosting,0.2,1200,1124,1276,0.8808777429467085,0.9366666666666666,152,76,76

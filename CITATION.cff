@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original datasets when reusing the analysis."
+type: software
+title: "Calibration and Age Allocation Under Limited Credit Review Capacity"
+authors:
+  - name: "Team Oversight"
+version: "0.6.0"
+license: MIT
+repository-code: "https://github.com/dheeraj-ue/team-oversight-credit-review"
+keywords:
+  - credit scoring
+  - calibration
+  - fairness
+  - human oversight
+# Add the actual Zenodo DOI and release date after publication.
+# Replace the collective author with the approved contributor names if needed.

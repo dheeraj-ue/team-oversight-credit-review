@@ -1,0 +1,41 @@
+dataset,selected_model,full_test_set_cases,evaluated_cases_age_21_plus,excluded_below_age_21,capacity,policy,reviewer_error_rate,reviews_expected,net_value_per_1000_expected,age_gap_of_expected_FNR,age_group_counts,interpretation
+Statlog German Credit,Gradient Boosting,200,197,3,0.0,No review,0.0,0.0,0.0,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.0,No review,0.2,0.0,0.0,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.0,Random review,0.0,0.0,0.0,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.0,Random review,0.2,0.0,0.0,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.0,Uncertainty review,0.0,0.0,0.0,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.0,Uncertainty review,0.2,0.0,0.0,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.0,Group-aware age review,0.0,0.0,0.0,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.0,Group-aware age review,0.2,0.0,0.0,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.0,Expected-value review,0.0,0.0,0.0,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.0,Expected-value review,0.2,0.0,0.0,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.05,No review,0.0,0.0,0.0,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.05,No review,0.2,0.0,0.0,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.05,Random review,0.0,10.000000000000004,11.53083047746666,0.14831852791878172,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.05,Random review,0.2,10.000000000000004,-10.577443376536431,0.1483185279187818,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.05,Uncertainty review,0.0,10.0,2.5380710659898473,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.05,Uncertainty review,0.2,10.0,-19.796954314720768,0.16090225563909774,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.05,Group-aware age review,0.0,10.0,2.5380710659898473,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.05,Group-aware age review,0.2,10.0,-19.796954314720768,0.16090225563909774,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.05,Expected-value review,0.0,10.0,12.690355329949238,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.05,Expected-value review,0.2,10.0,-9.644670050761379,0.16090225563909774,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.1,No review,0.0,0.0,0.0,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.1,No review,0.2,0.0,0.0,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.1,Random review,0.0,20.000000000000007,23.061660954933174,0.14038705583756345,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.1,Random review,0.2,20.000000000000007,-21.154886753072645,0.14038705583756347,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.1,Uncertainty review,0.0,20.0,35.53299492385787,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.1,Uncertainty review,0.2,20.0,-1.0152284263958815,0.15197368421052632,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.1,Group-aware age review,0.0,20.0,35.53299492385787,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.1,Group-aware age review,0.2,20.0,-1.0152284263958815,0.15197368421052632,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.1,Expected-value review,0.0,20.0,25.380710659898476,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.1,Expected-value review,0.2,20.0,-19.28934010152283,0.16842105263157894,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.2,No review,0.0,0.0,0.0,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.2,No review,0.2,0.0,0.0,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.2,Random review,0.0,39.00000000000001,44.97023886211954,0.12531725888324874,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.2,Random review,0.2,39.00000000000001,-41.25202916849194,0.1253172588832488,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.2,Uncertainty review,0.0,39.0,67.25888324873095,0.09375,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.2,Uncertainty review,0.2,39.0,-0.7614213197969111,0.1019736842105263,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.2,Group-aware age review,0.0,39.0,67.25888324873095,0.09375,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.2,Group-aware age review,0.2,39.0,-0.7614213197969111,0.1019736842105263,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.2,Expected-value review,0.0,39.0,36.80203045685279,0.15625,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit
+Statlog German Credit,Gradient Boosting,200,197,3,0.2,Expected-value review,0.2,39.0,-59.64467005076142,0.11578947368421053,21–30: n=84; 46+: n=36; 31–45: n=77,Exploratory second-dataset benchmark; separate model fit

@@ -1,0 +1,3 @@
+dataset,source_file,sha256,rows,source_url,dataset_doi,license
+Default of Credit Card Clients,default of credit card clients.xls,30c6be3abd8dcfd3e6096c828bad8c2f011238620f5369220bd60cfc82700933,30000,https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients,10.24432/C55S3H,CC BY 4.0
+Statlog German Credit,german.data,b21f3d81db8071257d5ff1deaeba1fd4303b62712e6fcc9715c7a86202cb5871,1000,https://archive.ics.uci.edu/dataset/144/statlog+german+credit+data,10.24432/C5NC77,CC BY 4.0

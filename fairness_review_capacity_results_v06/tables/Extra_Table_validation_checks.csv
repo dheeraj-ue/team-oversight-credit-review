@@ -1,0 +1,33 @@
+check,status
+Asymmetric reviewer and nondefault costs match hand calculation,passed
+Integer group encoding preserves group-rate gaps,passed
+Exact random-queue expectation matches exhaustive enumeration,passed
+Exact break-even gives zero value 0.05 Random review,passed
+Exact break-even gives zero value 0.05 Uncertainty review,passed
+Exact break-even gives zero value 0.05 Group-aware age review,passed
+Exact break-even gives zero value 0.05 Expected-value review,passed
+Exact break-even gives zero value 0.1 Random review,passed
+Exact break-even gives zero value 0.1 Uncertainty review,passed
+Exact break-even gives zero value 0.1 Group-aware age review,passed
+Exact break-even gives zero value 0.1 Expected-value review,passed
+Exact break-even gives zero value 0.2 Random review,passed
+Exact break-even gives zero value 0.2 Uncertainty review,passed
+Exact break-even gives zero value 0.2 Group-aware age review,passed
+Exact break-even gives zero value 0.2 Expected-value review,passed
+Age quotas exhaust feasible capacity 0,passed
+Age quotas exhaust feasible capacity 1,passed
+Age quotas exhaust feasible capacity 2,passed
+Age quotas exhaust feasible capacity 3,passed
+Age quotas exhaust feasible capacity 4,passed
+Invalid reviewer rate rejected -0.1,passed
+Invalid reviewer rate rejected 1.1,passed
+Invalid reviewer rate rejected nan,passed
+Deterministic reviewer endpoint agrees with simulation 0.0,passed
+Deterministic reviewer endpoint agrees with simulation 1.0,passed
+Expected-value baseline maximizes model-based ideal-review gain,passed
+Bootstrap includes every policy at every positive capacity,passed
+Paired intervals compare all policies on common cohort draws,passed
+No identical profile crosses grouped split training and test,passed
+Sensitivity grid contains every configured combination,passed
+RQ5 exact value is affine in symmetric reviewer error for fixed queues,passed
+Expected decision changes equal corrections plus introduced errors,passed

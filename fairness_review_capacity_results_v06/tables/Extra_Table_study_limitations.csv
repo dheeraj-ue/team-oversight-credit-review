@@ -1,0 +1,10 @@
+item,limitation
+Human review,Human review is simulated. The reviewer sees the true label only inside the simulation. No observed reviewer decisions are supplied.
+Reviewer errors,Main reviewer errors are independent and symmetric. Sensitivities use class-specific rates. Actual reviewer behavior is unobserved.
+Review cost,The review cost of 0.25 is a scenario assumption in normalized cost units.
+Primary dataset costs,The false-positive cost of 1 and false-negative cost of 5 are scenario assumptions. They are not observed Taiwan financial losses.
+Historical target,The target records a past outcome. It is not a correct measure of creditworthiness.
+German sex field,The German personal_status_sex field mixes sex and marital status. No German sex audit is reported.
+German age audit,"The German age audit uses the 21–30, 31–45 and 46+ groups. Records below age 21 are excluded from this audit."
+Feature importance,Coefficients and permutation importance describe model behaviour. Feature importance is not a causal effect.
+External benchmark,"The datasets differ in time, geography, population and feature definitions. Do not compare their absolute risk levels as one population."

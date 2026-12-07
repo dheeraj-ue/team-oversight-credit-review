@@ -1,0 +1,14 @@
+# Analysis versions recorded in the supplied v06 run settings (Python 3.14.3).
+# This is a direct-dependency specification, not a complete environment lock.
+numpy==2.4.4
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.8.0
+matplotlib==3.10.9
+# Supporting dependencies; original run versions were not recorded.
+ipython>=9,<10
+xlrd>=2.0.1,<3
+nbformat>=5.10,<6
+nbclient>=0.10,<1
+ipykernel>=6.29,<8
+jupyterlab>=4,<5

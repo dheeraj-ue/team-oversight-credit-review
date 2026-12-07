@@ -1,0 +1,22 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+# Jupyter and generated runs
+.ipynb_checkpoints/
+credit_review_work*/
+run/
+runs/
+# Download source data separately; retain its documentation
+/data/*
+!/data/README.md
+# Local tools and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Deliberately retain the supplied v06 notebook and aggregate results.

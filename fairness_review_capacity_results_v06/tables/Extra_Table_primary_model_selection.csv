@@ -1,0 +1,3 @@
+dataset,model,validation_calibrated_AUROC,selected,tie_rule
+UCI Default of Credit Card Clients,Logistic Regression,0.7547330130553255,False,Higher calibrated validation AUROC; exact tie -> Logistic Regression
+UCI Default of Credit Card Clients,Gradient Boosting,0.7761589086788394,True,Higher calibrated validation AUROC; exact tie -> Logistic Regression

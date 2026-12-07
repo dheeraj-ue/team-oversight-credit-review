@@ -1,0 +1,3 @@
+dataset,n_rows,n_model_features,positive_label,positive_label_rate,missing_cells
+UCI Default of Credit Card Clients,30000,23,Next-month default recorded in the source data,0.2212,0
+Statlog German Credit,1000,20,Source class 2 (bad-risk label),0.3,16

@@ -1,0 +1,38 @@
+setting,value
+seed,42
+library_versions,Python 3.14.3; NumPy 2.4.4; pandas 2.3.3; scikit-learn 1.8.0; Matplotlib 3.10.9; SciPy 1.17.1
+primary_split_sizes,train=18000 (60%); validation=6000 (20%); test=6000 (20%)
+german_split_sizes,train=600 (60%); validation=200 (20%); test=200 (20%)
+split_method,60/20/20; stratified; random_state=42
+model_settings,"Logistic Regression: max_iter=1200, solver=lbfgs; Gradient Boosting: HistGradientBoostingClassifier, max_iter=100, learning_rate=0.08, max_leaf_nodes=15, l2_regularization=1.0, early_stopping=True; Platt/sigmoid calibration fitted on validation predictions"
+false_negative_cost,5.0
+false_positive_cost,1.0
+review_cost_per_case,0.25
+decision_threshold,0.16666666666666666
+review_budgets,"0%, 5%, 10%, 20%"
+reviewer_error_rates,"0%, 10%, 20%, 30%, 40%"
+german_reviewer_error_rates,"0%, 20%"
+repetitions_per_simulation_cell,100
+bootstrap_resamples,2000
+bootstrap_seed,700042
+study_version,v06
+selection_assumption,Queues frozen to ideal reviewer within each cost scenario
+RQ4_estimator,Exact cost expectation; gap of expected group FNRs
+RQ5_estimator,Exact expected value and break-even; separate realized-gap simulation
+split_seeds,"[42, 43, 44, 45, 46, 47, 48, 49, 50, 51]"
+split_designs,Stratified random; grouped identical feature profiles
+false_negative_cost_grid,"[1.0, 2.0, 5.0, 10.0]"
+review_cost_grid,"[0.0, 0.25, 0.5, 1.0]"
+reviewer_class_scenarios,"[(0.0, 0.0), (0.1, 0.1), (0.2, 0.2), (0.4, 0.4), (0.1, 0.3), (0.3, 0.1)]"
+analysis_status,Revision after v05 results; additions exploratory
+operational_model_primary,Gradient Boosting
+operational_model_german,Gradient Boosting
+validation_AUROC_tie_rule,Higher calibrated validation AUROC; exact tie -> Logistic Regression
+german_age_eligible_test_n,197
+german_below_21_excluded_test_n,3
+rq3_feature_configurations,"Full, Minus repayment history, Minus bill amounts, Minus payment amounts, Minus sex and age, Minus credit limit"
+age_groups,21–30; 31–45; 46+
+group_aware_review,Proportional age-group quotas by largest remainder; uncertainty priority within each age group; no sex-based allocation
+reviewer_model,Reviewer response is based on the recorded label; main errors symmetric; sensitivities class-specific; reviewed decision replaces automatic decision
+target_interpretation,The label records a past outcome; it is not a correct measure of creditworthiness.
+feature_importance_interpretation,Feature importance is not a causal effect.

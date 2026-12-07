@@ -1,0 +1,17 @@
+dataset,grouping,group,metric,denominator,error_count,estimate,wilson_95_low,wilson_95_high,scope
+Primary,Recorded sex,Male,FNR,572,133,0.23251748251748253,0.1997526129443099,0.26885112283623164,Pointwise baseline rates; no multiplicity adjustment
+Primary,Recorded sex,Male,FPR,1800,656,0.36444444444444446,0.34252161675442505,0.38694463006360624,Pointwise baseline rates; no multiplicity adjustment
+Primary,Recorded sex,Female,FNR,755,182,0.2410596026490066,0.21190964146759356,0.2728312151961315,Pointwise baseline rates; no multiplicity adjustment
+Primary,Recorded sex,Female,FPR,2873,1008,0.3508527671423599,0.3336116822370358,0.36849216593563655,Pointwise baseline rates; no multiplicity adjustment
+Primary,Age group,21–30,FNR,467,99,0.21199143468950749,0.1773487458047765,0.2513336801783598,Pointwise baseline rates; no multiplicity adjustment
+Primary,Age group,21–30,FPR,1714,617,0.35997666277712953,0.337589414056961,0.3829901554165093,Pointwise baseline rates; no multiplicity adjustment
+Primary,Age group,46+,FNR,269,65,0.241635687732342,0.19434923054237746,0.2961974019202939,Pointwise baseline rates; no multiplicity adjustment
+Primary,Age group,46+,FPR,730,292,0.4,0.36507480241418117,0.43597214274666257,Pointwise baseline rates; no multiplicity adjustment
+Primary,Age group,31–45,FNR,591,151,0.25549915397631134,0.22199364688515016,0.2921626115354408,Pointwise baseline rates; no multiplicity adjustment
+Primary,Age group,31–45,FPR,2229,755,0.33871691341408705,0.3193619324669864,0.3586268485279034,Pointwise baseline rates; no multiplicity adjustment
+German benchmark,Age group,21–30,FNR,32,5,0.15625,0.06864420282505708,0.31754149597530396,Pointwise baseline rates; no multiplicity adjustment
+German benchmark,Age group,21–30,FPR,52,37,0.7115384615384616,0.5772721196331574,0.8167003958529009,Pointwise baseline rates; no multiplicity adjustment
+German benchmark,Age group,46+,FNR,7,1,0.14285714285714285,0.02567962434474358,0.5131278292743189,Pointwise baseline rates; no multiplicity adjustment
+German benchmark,Age group,46+,FPR,29,7,0.2413793103448276,0.12218422442520085,0.4210760161781133,Pointwise baseline rates; no multiplicity adjustment
+German benchmark,Age group,31–45,FNR,19,0,0.0,0.0,0.16817922405261626,Pointwise baseline rates; no multiplicity adjustment
+German benchmark,Age group,31–45,FPR,58,20,0.3448275862068966,0.23561089331950166,0.47332223433859577,Pointwise baseline rates; no multiplicity adjustment

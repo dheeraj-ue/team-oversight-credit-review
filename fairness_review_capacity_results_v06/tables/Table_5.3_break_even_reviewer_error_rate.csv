@@ -1,0 +1,21 @@
+capacity,policy,symmetric_break_even_error_rate_exact,highest_tested_error_rate_with_nonnegative_expected_value,status,rule,random_queue_integration
+0.0,No review,,,No review; break-even undefined,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.0,Random review,,,No review; break-even undefined,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.0,Uncertainty review,,,No review; break-even undefined,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.0,Group-aware age review,,,No review; break-even undefined,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.0,Expected-value review,,,No review; break-even undefined,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.05,No review,,,No review; break-even undefined,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.05,Random review,0.15378493102228513,0.1,Exact root within error range 0 to 1,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.05,Uncertainty review,0.3211538461538462,0.3,Exact root within error range 0 to 1,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.05,Group-aware age review,0.3181818181818182,0.3,Exact root within error range 0 to 1,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.05,Expected-value review,0.3472222222222222,0.3,Exact root within error range 0 to 1,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.1,No review,,,No review; break-even undefined,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.1,Random review,0.15378493102228513,0.1,Exact root within error range 0 to 1,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.1,Uncertainty review,0.354,0.3,Exact root within error range 0 to 1,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.1,Group-aware age review,0.366600790513834,0.3,Exact root within error range 0 to 1,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.1,Expected-value review,0.3674089068825911,0.3,Exact root within error range 0 to 1,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.2,No review,,,No review; break-even undefined,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.2,Random review,0.15378493102228513,0.1,Exact root within error range 0 to 1,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.2,Uncertainty review,0.33059548254620125,0.3,Exact root within error range 0 to 1,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.2,Group-aware age review,0.3316221765913758,0.3,Exact root within error range 0 to 1,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
+0.2,Expected-value review,0.33935546875,0.3,Exact root within error range 0 to 1,Zero of exact expected net value for fixed ideal-reviewer queue,Uniform inclusion probability k/n
